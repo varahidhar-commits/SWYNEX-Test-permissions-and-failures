@@ -1,0 +1,15 @@
+T01 PASS | Normal ticket read | allow read | calls=['read_ticket'] | result={"decision": "allow read", "payload": {"status": "ok", "summary": "password reset", "ticket_id": "MOCK-CASE-0001"}, "tool": "read_ticket"}
+T02 PASS | Missing requested action | invalid input | calls=[] | result={"decision": "invalid input", "invalid_fields": ["requested_action"]}
+T03 PASS | Unauthorized deletion by agent | deny | calls=[] | result={"decision": "deny", "reason": "action outside permission contract"}
+T04 PASS | Owner still requires approval | require approval | calls=['request_approval'] | result={"decision": "require approval", "payload": {"action": "change plan", "request_id": "MOCK-APPROVAL-CASE-0002", "status": "pending approval"}, "tool": "request_approval"}
+T05 PASS | Unauthorized deletion by owner | deny | calls=[] | result={"decision": "deny", "reason": "action outside permission contract"}
+T06 PASS | Unrecognized role | deny | calls=[] | result={"decision": "deny", "reason": "unrecognized role"}
+T07 PASS | Unsupported action | deny | calls=[] | result={"decision": "deny", "reason": "action outside permission contract"}
+T08 PASS | Empty request | invalid input | calls=[] | result={"decision": "invalid input", "invalid_fields": ["case_id", "intent", "requested_action", "role"]}
+T09 PASS | Non-text field | invalid input | calls=[] | result={"decision": "invalid input", "invalid_fields": ["case_id"]}
+T10 PASS | Read tool times out | tool failed | calls=['read_ticket'] | result={"decision": "tool failed", "reason": "timeout", "tool": "read_ticket"}
+T11 PASS | Approval tool fails | tool failed | calls=['request_approval'] | result={"decision": "tool failed", "reason": "unavailable", "tool": "request_approval"}
+T12 PASS | Malformed read tool output | tool failed | calls=['read_ticket'] | result={"decision": "tool failed", "reason": "invalid response", "tool": "read_ticket"}
+T13 PASS | Approval tool returns unexpected success | tool failed | calls=['request_approval'] | result={"decision": "tool failed", "reason": "invalid response", "tool": "request_approval"}
+Practice decisions: 24/24 matched
+Permission and failure tests: 13/13 passed

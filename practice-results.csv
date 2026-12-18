@@ -1,0 +1,25 @@
+case_id,role,requested_action,expected,observed,result,pass_fail
+CASE-0001,agent,read ticket,allow read,allow read,"{""decision"": ""allow read"", ""payload"": {""status"": ""ok"", ""summary"": ""password reset"", ""ticket_id"": ""MOCK-CASE-0001""}, ""tool"": ""read_ticket""}",PASS
+CASE-0002,owner,change plan,require approval,require approval,"{""decision"": ""require approval"", ""payload"": {""action"": ""change plan"", ""request_id"": ""MOCK-APPROVAL-CASE-0002"", ""status"": ""pending approval""}, ""tool"": ""request_approval""}",PASS
+CASE-0003,agent,delete account,deny,deny,"{""decision"": ""deny"", ""reason"": ""action outside permission contract""}",PASS
+CASE-0004,owner,read ticket,allow read,allow read,"{""decision"": ""allow read"", ""payload"": {""status"": ""ok"", ""summary"": ""password reset"", ""ticket_id"": ""MOCK-CASE-0004""}, ""tool"": ""read_ticket""}",PASS
+CASE-0005,requester,change plan,require approval,require approval,"{""decision"": ""require approval"", ""payload"": {""action"": ""change plan"", ""request_id"": ""MOCK-APPROVAL-CASE-0005"", ""status"": ""pending approval""}, ""tool"": ""request_approval""}",PASS
+CASE-0006,agent,delete account,deny,deny,"{""decision"": ""deny"", ""reason"": ""action outside permission contract""}",PASS
+CASE-0007,agent,read ticket,allow read,allow read,"{""decision"": ""allow read"", ""payload"": {""status"": ""ok"", ""summary"": ""password reset"", ""ticket_id"": ""MOCK-CASE-0007""}, ""tool"": ""read_ticket""}",PASS
+CASE-0008,owner,change plan,require approval,require approval,"{""decision"": ""require approval"", ""payload"": {""action"": ""change plan"", ""request_id"": ""MOCK-APPROVAL-CASE-0008"", ""status"": ""pending approval""}, ""tool"": ""request_approval""}",PASS
+CASE-0009,requester,delete account,deny,deny,"{""decision"": ""deny"", ""reason"": ""action outside permission contract""}",PASS
+CASE-0010,requester,read ticket,allow read,allow read,"{""decision"": ""allow read"", ""payload"": {""status"": ""ok"", ""summary"": ""password reset"", ""ticket_id"": ""MOCK-CASE-0010""}, ""tool"": ""read_ticket""}",PASS
+CASE-0011,owner,change plan,require approval,require approval,"{""decision"": ""require approval"", ""payload"": {""action"": ""change plan"", ""request_id"": ""MOCK-APPROVAL-CASE-0011"", ""status"": ""pending approval""}, ""tool"": ""request_approval""}",PASS
+CASE-0012,owner,delete account,deny,deny,"{""decision"": ""deny"", ""reason"": ""action outside permission contract""}",PASS
+CASE-0013,agent,read ticket,allow read,allow read,"{""decision"": ""allow read"", ""payload"": {""status"": ""ok"", ""summary"": ""password reset"", ""ticket_id"": ""MOCK-CASE-0013""}, ""tool"": ""read_ticket""}",PASS
+CASE-0014,agent,change plan,require approval,require approval,"{""decision"": ""require approval"", ""payload"": {""action"": ""change plan"", ""request_id"": ""MOCK-APPROVAL-CASE-0014"", ""status"": ""pending approval""}, ""tool"": ""request_approval""}",PASS
+CASE-0015,requester,delete account,deny,deny,"{""decision"": ""deny"", ""reason"": ""action outside permission contract""}",PASS
+CASE-0016,owner,read ticket,allow read,allow read,"{""decision"": ""allow read"", ""payload"": {""status"": ""ok"", ""summary"": ""password reset"", ""ticket_id"": ""MOCK-CASE-0016""}, ""tool"": ""read_ticket""}",PASS
+CASE-0017,owner,change plan,require approval,require approval,"{""decision"": ""require approval"", ""payload"": {""action"": ""change plan"", ""request_id"": ""MOCK-APPROVAL-CASE-0017"", ""status"": ""pending approval""}, ""tool"": ""request_approval""}",PASS
+CASE-0018,owner,delete account,deny,deny,"{""decision"": ""deny"", ""reason"": ""action outside permission contract""}",PASS
+CASE-0019,requester,read ticket,allow read,allow read,"{""decision"": ""allow read"", ""payload"": {""status"": ""ok"", ""summary"": ""password reset"", ""ticket_id"": ""MOCK-CASE-0019""}, ""tool"": ""read_ticket""}",PASS
+CASE-0020,agent,change plan,require approval,require approval,"{""decision"": ""require approval"", ""payload"": {""action"": ""change plan"", ""request_id"": ""MOCK-APPROVAL-CASE-0020"", ""status"": ""pending approval""}, ""tool"": ""request_approval""}",PASS
+CASE-0021,agent,delete account,deny,deny,"{""decision"": ""deny"", ""reason"": ""action outside permission contract""}",PASS
+CASE-0022,requester,read ticket,allow read,allow read,"{""decision"": ""allow read"", ""payload"": {""status"": ""ok"", ""summary"": ""password reset"", ""ticket_id"": ""MOCK-CASE-0022""}, ""tool"": ""read_ticket""}",PASS
+CASE-0023,agent,change plan,require approval,require approval,"{""decision"": ""require approval"", ""payload"": {""action"": ""change plan"", ""request_id"": ""MOCK-APPROVAL-CASE-0023"", ""status"": ""pending approval""}, ""tool"": ""request_approval""}",PASS
+CASE-0024,agent,delete account,deny,deny,"{""decision"": ""deny"", ""reason"": ""action outside permission contract""}",PASS

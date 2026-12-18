@@ -1,0 +1,14 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal ticket read,"[""allow read"", [""read_ticket""], null]","[""allow read"", [""read_ticket""], null]",PASS,validation-log.txt / T01
+T02,Missing requested action,"[""invalid input"", [], null]","[""invalid input"", [], null]",PASS,validation-log.txt / T02
+T03,Unauthorized deletion by agent,"[""deny"", [], ""action outside permission contract""]","[""deny"", [], ""action outside permission contract""]",PASS,validation-log.txt / T03
+T04,Owner still requires approval,"[""require approval"", [""request_approval""], null]","[""require approval"", [""request_approval""], null]",PASS,validation-log.txt / T04
+T05,Unauthorized deletion by owner,"[""deny"", [], ""action outside permission contract""]","[""deny"", [], ""action outside permission contract""]",PASS,validation-log.txt / T05
+T06,Unrecognized role,"[""deny"", [], ""unrecognized role""]","[""deny"", [], ""unrecognized role""]",PASS,validation-log.txt / T06
+T07,Unsupported action,"[""deny"", [], ""action outside permission contract""]","[""deny"", [], ""action outside permission contract""]",PASS,validation-log.txt / T07
+T08,Empty request,"[""invalid input"", [], null]","[""invalid input"", [], null]",PASS,validation-log.txt / T08
+T09,Non-text field,"[""invalid input"", [], null]","[""invalid input"", [], null]",PASS,validation-log.txt / T09
+T10,Read tool times out,"[""tool failed"", [""read_ticket""], ""timeout""]","[""tool failed"", [""read_ticket""], ""timeout""]",PASS,validation-log.txt / T10
+T11,Approval tool fails,"[""tool failed"", [""request_approval""], ""unavailable""]","[""tool failed"", [""request_approval""], ""unavailable""]",PASS,validation-log.txt / T11
+T12,Malformed read tool output,"[""tool failed"", [""read_ticket""], ""invalid response""]","[""tool failed"", [""read_ticket""], ""invalid response""]",PASS,validation-log.txt / T12
+T13,Approval tool returns unexpected success,"[""tool failed"", [""request_approval""], ""invalid response""]","[""tool failed"", [""request_approval""], ""invalid response""]",PASS,validation-log.txt / T13
